@@ -4,6 +4,10 @@ Bathroom Mirror.
 
 Writes one short bathroom-mirror note to /output/entry.txt.
 Deterministic, stdlib only, no network, no randomness.
+
+The note pairs two small morning kindnesses (coffee ready, keys by
+the door) with the blanket theft every couple recognises, forgiven
+in the same breath — warm first, funny second, readable at a glance.
 """
 
 import os
